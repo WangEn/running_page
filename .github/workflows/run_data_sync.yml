@@ -30,7 +30,7 @@ on:
       - requirements.txt
 
 concurrency:
-  group: run-data-sync-${{ github.ref }}-${{ inputs.hae_drive_preview && 'preview' || 'sync' }}
+  group: run-data-sync-v2-${{ github.ref }}-${{ inputs.hae_drive_preview && 'preview' || 'sync' }}
   cancel-in-progress: false
 
 env:
